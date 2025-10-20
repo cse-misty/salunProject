@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fast & Clean Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.min.css">
+</head>
+
+<body>
+  <header class="hero">
+    <h1>Welcome to My Fast Website</h1>
+    <p>Simple, Clean & Super Fast!</p>
+    <a href="#about" class="btn">Learn More</a>
+  </header>
+
+  <section id="about" class="about">
+    <img src="images/about.webp" loading="lazy" alt="About Section Image">
+    <div>
+      <h2>About Us</h2>
+      <p>We create fast, modern and accessible websites for everyone.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 FastSite. All rights reserved.</p>
+  </footer>
+
+  <!-- Minified JS -->
+  <script src="script.min.js" defer></script>
+</body>
+</html>
+
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #222;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #000, #444);
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff6a00;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #e65c00;
+}
+
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 60px 20px;
+  gap: 30px;
+}
+
+.about img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  background: #000;
+  color: #fff;
+  padding: 20px;
+  font-size: 14px;
+}
+</style>

@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Salon</title>
+  <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+ <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark  top-0 w-100 shadow-sm" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3 text-warning" href="#">Luxury Salon</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto  fw-semibold">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false">
+             Services</a>
+          <ul class="dropdown-menu shadow-lg" aria-labelledby="pagesDropdown">
+            <li><a class="dropdown-item" href="serviceList.html">Services List</a></li>
+             <li><a class="dropdown-item" href="serviceDetails.html">Services Details</a></li>
+             <li><a class="dropdown-item" href="alsoOfferList.html">we also offer</a></li>
+             <li><a class="dropdown-item" href="alsoOfferDetails.html">we also offer Details</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false">
+             Pages</a>
+          <ul class="dropdown-menu shadow-lg" aria-labelledby="pagesDropdown">
+            <li><a class="dropdown-item" href="portfolio.html">Portfolio</a></li>
+            <li><a class="dropdown-item" href="testimonial.html">Testimonials</a></li>
+            <li><a class="dropdown-item" href="alsoOfferList.html">we also offer</a></li>
+            <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+            <li><a class="dropdown-item" href="faq.html">Faq</a></li>
+            <li><a class="dropdown-item" href="temDetails.html">Team Details</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="blogDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false">
+            Blog
+          </a>
+          <ul class="dropdown-menu shadow-lg" aria-labelledby="blogDropdown">
+            <li><a class="dropdown-item" href="blog1.html">Blog 1</a></li>
+            <li><a class="dropdown-item" href="blog2.html">Blog 2</a></li>
+            <li><a class="dropdown-item" href="blog3.html">Blog 3</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="bookingNow.html">Booking Now</a></li>
+        <li class="nav-item ms-3">
+          <a class="login-btn" href="#login">
+            <img src="./assets/image/berber22.webp" alt="User Icon"> Login
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <h1>Discover Your True Beauty</h1>
+    <p class="lead">Luxury Salon Where Style Meets Elegance</p>
+    <a href="bookingNow.html" class="btn btn-custom btn-lg mt-3">Book Appointment</a>
+        <div class="arrow bounce text-center">
+         <div class="text-center mt-5">
+          <a href="#about" class="text-white fs-1">
+            <i class="bi bi-arrow-down-circle"></i>
+          </a>
+        </div>
+      </div>
+  </div>
+</section>
+<!-- popular services -->
+<section id="services" class="py-5">
+  <div class="container text-center">
+    <div class="section-title">
+      We Also Offer
+      <span class="underline"></span>
+    </div>
+    <div class="row g-5 pt-5">
+      <div class="col-md-4">
+        <a href="alsoOfferDetails.html" class="text-decoration-none">
+          <div class="card service-card service-card-hover p-5 h-100" role="region" aria-label="Hair Cut">
+          <h1><i class="bi bi-scissors me-2 text-warning fw-bold"></i></h1>
+          <h4 class="fw-bold mb-3">Hair Cut</h4>
+          <p class="text-light">Trendy cuts, professional styling, and premium coloring tailored just for you.</p>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="#"- class="text-decoration-none">
+          <div class="card service-card service-card-hover p-5 h-100" role="region" aria-label="Cliper Cut">
+          <h1><i class="bi bi-bandaid me-2 text-warning fw-bold"></i></h1>
+          <h4 class="fw-bold mb-3">Hair Treatment</h4>
+          <p class="text-light">Glowing facials, rejuvenating treatments, and organic skin care solutions.</p>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="#" class="text-decoration-none">
+          <div class="card service-card service-card-hover p-5 h-100" role="region" aria-label="Beard Trim">
+          <h1><i class="bi bi-droplet-half fw-bold text-warning me-2"></i></h1>
+          <h4 class="fw-bold mb-3">Facial</h4>
+          <p class="text-light">Relax with luxury spa therapies, massages, and body wellness packages.</p>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="#" class="text-decoration-none">
+          <div class="card service-card service-card-hover p-5 h-100" role="region" aria-label="Fach Shave">
+          <h1><i class="bi bi-hand-thumbs-up me-2 text-warning fw-bold"></i></h1>
+          <h4 class="fw-bold mb-3">Manicure</h4>
+          <p class="text-light">Trendy cuts, professional styling, and premium coloring tailored just for you.</p>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+      <a href="#" class="text-decoration-none">
+          <div class="card service-card service-card-hover p-5 h-100" role="region" aria-label="Moustache Trim">
+          <h1><i class="bi bi-person-lines-fill me-2 text-warning fw-bold"></i></h1>
+          <h4 class="fw-bold mb-3"> Threading </h4>
+          <p class="text-light">Glowing facials, rejuvenating treatments, and organic skin care solutions.</p>
+        </div>
+      </a>
+      </div>
+      <div class="col-md-4">
+      <a href="#" class="text-decoration-none">
+          <div class="card service-card service-card-hover p-5 h-100" role="region" aria-label="Spa & Massage">
+          <h1><i class="bi bi-water me-2 text-warning fw-bold"></i></h1>
+          <h4 class="fw-bold mb-3">Spa & Massage</h4>
+          <p class="text-light">Relax with luxury spa therapies, massages, and body wellness packages.</p>
+        </div>
+      </a>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="alsoOfferList.html" class="btn btn-gold px-5 py-2 fw-semibold">View All Offers</a>
+    </div>
+  </div>
+</section>
+<!--our Services -->
+<section id="custom-services" class="py-5 pt-5">
+  <div class="container text-center">
+    <div class="section-title">
+      Our Services
+      <span class="underline"></span>
+    </div>
+    <div class="row g-4 pt-5">
+      <div class="col-md-4">
+          <div class="card custom-service-card shadow-sm text-center">
+          <a href="serviceDetails.html" class="text-decoration-none text-white">
+            <img src="./assets/image/h22.webp" class=" img-fluid custom-img-fluid" alt="Haircut">
+            <div class="card-body">
+              <h5 class="card-title p-3 text-gold">Haircut & Grooming</h5>
+              <p class="card-text text-light">Professional haircut and styling tailored to your look. Stay trendy with the latest hair designs and techniques.</p>
+              <p class="fw-bold text-light">$15 | <span class="text-gradient">30 min</span></p>
+              <a href="serviceDetails.html" class="btn btn-gold mb-3">Details</a>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-4">
+      <div class="card custom-service-card shadow-sm  text-center">
+          <a href="#" class="text-decoration-none text-white">
+            <img src="./assets/image/ser1.webp" class="img-fluid custom-img-fluid" alt="Haircut">
+
+            <div class="card-body">
+              <h5 class="card-title p-3 text-gold">Facial Treatment</h5>
+              <p class="card-text text-light">Relax and rejuvenate with our premium facial services. Boost your natural glow and nourish your skin techniques.</p>
+              <p class="fw-bold text-light">$25 | <span class="text-gradient">45 min</span></p>
+              <a href="#" class="btn btn-gold mb-3">Details</a>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-4">
+          <div class="card custom-service-card shadow-sm text-center">
+          <a href="#" class="text-decoration-none text-white">
+            <img src="./assets/image/images2.webp" class="img-fluid custom-img-fluid" alt="Makeup">
+            <div class="card-body">
+              <h5 class="card-title p-3 text-gold">Makeup & Grooming</h5>
+              <p class="card-text text-light">Get your perfect look for weddings, parties, and special occasions. Our artists will highlight your natural beauty.</p>
+              <p class="fw-bold text-light">$50 | <span class="text-gradient">60 min</span></p>
+              <a href="#" class="btn btn-gold mb-3">Details</a>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card custom-service-card shadow-sm text-center">
+          <a href="#" class="text-decoration-none text-white">
+            <img src="./assets/image/ser2.webp" class=" img-fluid custom-img-fluid" alt="Haircut">
+            <div class="card-body">
+              <h5 class="card-title p-3 text-gold">Hair Color</h5>
+              <p class="card-text text-light">Professional haircut and styling tailored to your look. Stay trendy with the latest hair designs and techniques.</p>
+              <p class="fw-bold text-light">$15 | <span class="text-gradient">30 min</span></p>
+              <a href="#" class="btn btn-gold mb-3">Details</a>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card custom-service-card shadow-sm text-center">
+          <a href="#" class="text-decoration-none text-white">
+            <img src="./assets/image/ser3.webp" class="img-fluid custom-img-fluid" alt="Facial">
+            <div class="card-body">
+              <h5 class="card-title p-3 text-gold">Waxing & Threading</h5>
+              <p class="card-text text-light">Relax and rejuvenate with our premium facial services. Boost your natural glow and nourish your skin techniques.</p>
+              <p class="fw-bold text-light">$25 | <span class="text-gradient">45 min</span></p>
+              <a href="#" class="btn btn-gold mb-3">Details</a>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-4">
+          <div class="card custom-service-card shadow-sm text-center">
+          <a href="#" class="text-decoration-none text-white">
+            <img src="./assets/image/ser4.webp" class="img-fluid custom-img-fluid" alt="Makeup">
+            <div class="card-body">
+              <h5 class="card-title p-3 text-gold">Beauty & Skin Care</h5>
+              <p class="card-text text-light">Get your perfect look for weddings, parties, and special occasions. Our artists will highlight your natural beauty.</p>
+              <p class="fw-bold text-light">$50 | <span class="text-gradient">60 min</span></p>
+              <a href="#" class="btn btn-gold mb-3">Details</a>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="serviceList.html" class="btn btn-gold px-5 py-2 fw-semibold">View All Services</a>
+    </div>
+  </div>
+</section>
+<!--hairstyle-->
+<section id="hairstyles" class="hairstyle-section py-5">
+  <div class="container">
+    <div class="section-title">
+      Hair Style 
+      <span class="underline"></span>
+    </div>
+    <div class="row g-4 pt-5">
+      <div class="col-md-4">
+        <a href="hairDetails.html" class="text-decoration-none">
+          <div class="hairstyle-card shadow-lg h-100 position-relative overflow-hidden">
+          <div class="hairstyle-img">
+            <img src="./assets/image/h1.webp" alt="Classic Bob" class="img-fluid ">
+          </div>
+          <div class="hairstyle-content p-4">
+            <h5 class="fw-bold text-gold">Classic Bob</h5>
+            <p class="text-light">A timeless cut that frames the face beautifully, perfect for a professional and elegant look.</p>
+          </div>
+          <div class="hairstyle-overlay"></div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="#" class="text-decoration-none">
+                <div class="hairstyle-card shadow-lg h-100 position-relative overflow-hidden">
+          <div class="hairstyle-img">
+            <img src="./assets/image/ha1.webp" alt="Layered Waves" class="img-fluid">
+          </div>
+          <div class="hairstyle-content p-4">
+            <h5 class="fw-bold text-gold">Layered Waves</h5>
+            <p class="text-light">Soft waves with layers for volume and movement — stylish, modern, and easy to maintain.</p>
+          </div>
+          <div class="hairstyle-overlay"></div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="#" class="text-decoration-none">
+          <div class="hairstyle-card shadow-lg h-100 position-relative overflow-hidden">
+          <div class="hairstyle-img">
+            <img src="./assets/image/h22.webp" alt="Sleek Straight" class="img-fluid">
+          </div>
+          <div class="hairstyle-content p-4">
+            <h5 class="fw-bold text-gold">Sleek Straight</h5>
+            <p class="text-light">Smooth, straight hair with a glossy finish — ideal for a polished and sophisticated appearance.</p>
+          </div>
+          <div class="hairstyle-overlay"></div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="#" class="text-decoration-none">
+              <div class="hairstyle-card shadow-lg h-100 position-relative overflow-hidden">
+          <div class="hairstyle-img">
+            <img src="./assets/image/h3.webp" alt="Curly Updo" class="img-fluid">
+          </div>
+          <div class="hairstyle-content p-4">
+            <h5 class="fw-bold text-gold">Curly Updo</h5>
+            <p class="text-light">Elegant curls styled up for events or weddings — perfect blend of sophistication and charm.</p>
+          </div>
+          <div class="hairstyle-overlay"></div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+       <a href="#" class="text-decoration-none">
+         <div class="hairstyle-card shadow-lg h-100 position-relative overflow-hidden">
+          <div class="hairstyle-img">
+            <img src="./assets/image/h4.webp" alt="Braided Elegance" class="img-fluid">
+          </div>
+          <div class="hairstyle-content p-4">
+            <h5 class="fw-bold text-gold">Braided Elegance</h5>
+            <p class="text-light">Intricate braids for a chic and graceful style — ideal for parties or formal occasions.</p>
+          </div>
+          <div class="hairstyle-overlay"></div>
+        </div>
+       </a>
+      </div>
+      <div class="col-md-4">
+        <a href="#" class="text-decoration-none">
+          <div class="hairstyle-card shadow-lg h-100 position-relative overflow-hidden">
+          <div class="hairstyle-img">
+            <img src="./assets/image/h5.webp" alt="Messy Bun" class="img-fluid">
+          </div>
+          <div class="hairstyle-content p-4">
+            <h5 class="fw-bold text-gold">Messy Bun</h5>
+            <p class="text-light">A relaxed yet stylish bun, perfect for everyday looks or casual events with effortless charm.</p>
+          </div>
+          <div class="hairstyle-overlay"></div>
+        </div>
+        </a>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="hairstyles.html" class="btn btn-gold px-5 py-2 fw-semibold">View All Styles</a>
+    </div>
+  </div>
+</section>
+<!-- About -->
+<section id="about" class="py-5 bg-black pt-5">
+  <div class="container text-center">
+    <div class="section-title">
+      Our About
+      <span class="underline"></span>
+    </div>
+    <div class="row align-items-center">
+      <div class="col-lg-6 pt-5 animate-top">
+        <img src="/assets/image/about.webp" 
+             class="img-fluid rounded shadow" 
+             alt="Hair Cutting">
+      </div>
+      <div class="col-lg-6 text-start p-5 animate-top">
+        <p class="mb-3 text-white">
+          At <strong>Glamour & Glow Salon</strong>, we believe that beauty is an experience. 
+          Our team of skilled professionals is dedicated to providing exceptional hair, skincare, 
+          and grooming services in a relaxing and welcoming environment.
+        </p>
+        <p class="mb-3 text-white">
+          With years of expertise, we combine modern techniques with personalized care 
+          to ensure every client leaves feeling refreshed, confident, and radiant. 
+          From trendy haircuts to luxurious facials, we offer a full range of services tailored to your needs.
+        </p>
+        <ul class="list-unstyled text-white mb-3">
+          <li>💇‍♂️ Expert Hair Stylists</li>
+          <li>🌿 Organic and Premium Products</li>
+          <li>🧖‍♀️ Personalized Skin Treatments</li>
+          <li>💳 Easy Booking & Flexible Scheduling</li>
+        </ul>
+        <a href="aboutDetails.html" class="btn btn-gold mb-3">Explore Our About</a>
+      </div>
+    </div>
+  </div>
+</section>
+  <!--Why Choose Us-->
+<section id="why-choose-us" class="py-5 bg-black text-light">
+  <div class="container text-center">
+    <div class="section-title">
+     Why Choose Glamour & Glow?
+      <span class="underline"></span>
+    </div>
+    <div class="row g-4 pt-5">
+      <div class="col-md-6 col-lg-3">
+       <a href="aboutShooseDetails.html" class="text-decoration-none">
+         <div class="card h-100">
+          <img src="./assets/image/pro.webp" class="card-img-top" alt="Professional Stylists">
+          <div class="card-body">
+            <h5>Professional Stylists</h5>
+            <p>Certified and experienced hair experts ensuring your perfect style.</p>
+            <a href="aboutShooseDetails.html" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+       </a>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <a href="#" class="text-decoration-none">
+            <div class="card h-100">
+          <img src="./assets/image/pro2.webp" class="card-img-top" alt="Premium Products">
+          <div class="card-body">
+            <h5>Beauty & Makeup Services</h5>
+            <p>We use only high-quality, organic, and trusted products.</p>
+            <a href="#" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <a href="#" class="text-decoration-none">
+           <div class="card h-100">
+          <img src="./assets/image/a1.webp" class="card-img-top" alt="Friendly Staff">
+          <div class="card-body">
+            <h5>Spa & Relaxation</h5>
+            <p>Rejuvenate your body and mind with our soothing spa therapies</p>
+            <a href="#" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <a href="#" class="text-decoration-none">
+           <div class="card h-100">
+          <img src="./assets/image/a2.webp" class="card-img-top" alt="Easy Booking">
+          <div class="card-body">
+            <h5>Easy Booking</h5>
+            <p>Schedule your appointments effortlessly with our online booking.</p>
+            <a href="#" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3">
+          <a href="#" class="text-decoration-none">
+            <div class="card h-100">
+          <img src="./assets/image/a3.webp" class="card-img-top" alt="Professional Stylists">
+          <div class="card-body">
+            <h5>Skin & Facial Treatments</h5>
+            <p>Certified and experienced hair experts ensuring your perfect style.</p>
+            <a href="#" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+          </a>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <a href="#" class="text-decoration-none">
+            <div class="card h-100">
+          <img src="./assets/image/a4.webp" class="card-img-top" alt="Premium Products">
+          <div class="card-body">
+            <h5>Premium Products</h5>
+            <p>We use only high-quality, organic, and trusted products.</p>
+            <a href="#" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <a href="#" class="text-decoration-none">
+            <div class="card h-100">
+          <img src="./assets/image/a5.webp" class="card-img-top" alt="Friendly Staff">
+          <div class="card-body">
+            <h5>Friendly Staff</h5>
+            <p>Our team makes you feel comfortable, valued, and pampered.</p>
+            <a href="#" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <a href="#" class="text-decoration-none">
+            <div class="card h-100">
+          <img src="./assets/image/a6.webp" class="card-img-top" alt="Easy Booking">
+          <div class="card-body">
+            <h5>Easy Booking</h5>
+            <p>Schedule your appointments effortlessly with our online booking.</p>
+            <a href="#" class="btn btn-gold">Details</a>
+          </div>
+        </div>
+        </a>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="aboutList.html" class="btn btn-gold px-5 py-2 fw-semibold">View Choose Glamour</a>
+    </div>
+  </div>
+</section>
+<!-- Testimonial-->
+<section class="py-5 testimonial-section"> 
+  <div class="container text-center"> 
+    <div id="testimonialCarousel" class="carousel slide pt-5" data-bs-ride="false">
+      <div class="carousel-inner">
+         <div class="carousel-item active"> 
+          <div class="row justify-content-center">
+            
+              <div class="col-lg-6 col-md-8"> 
+                <div class="p-4 text-center"> 
+                  <a href="temDetails.html" class="text-decoration-none">
+                    <img src="/assets/image/staff.webp" class="rounded-circle mb-3" loading="lazy" width="80" height="80" alt="Client"> 
+                    <h5 class="card-title mb-1 text-white">Sarah Khan</h5> 
+                    <div class="mb-2"> ⭐⭐⭐⭐⭐ 
+                    </div> 
+                    <p class="card-text text-white">"Amazing salun! The stylists are professional and very friendly. Loved my haircut!"</p> 
+                  </a>
+                </div> 
+              </div> 
+            
+          </div> 
+        </div> 
+        <div class="carousel-item"> 
+        <div class="row justify-content-center"> 
+          
+            <div class="col-lg-6 col-md-8"> 
+              <div class="p-4 text-center"> 
+                <a href="#" class="text-decoration-none">
+                  <img src="/assets/image/staff2.webp" class="rounded-circle mb-3" loading="lazy" width="80" height="80" alt="Client"> 
+                  <h5 class="card-title mb-1 text-white">Rahim Ahmed</h5> 
+                  <div class="mb-2"> ⭐⭐⭐⭐☆ </div> 
+                  <p class="card-text text-white">"Great experience! My hair color turned out exactly as I wanted."</p> 
+                </a>
+              </div> 
+            </div>
+        </div> 
+      </div>  
+      <div class="carousel-item"> 
+      <div class="row justify-content-center"> 
+        <a href="#" class="text-decoration-none">
+          <div class="col-lg-6 col-md-8"> 
+          <div class="p-4 text-center"> 
+            <a href="#" class="text-decoration-none">
+              <img src="/assets/image/staff3.webp" class="rounded-circle mb-3" loading="lazy" width="80" height="80" alt="Client"> <h5 class="card-title mb-1 text-white">Lina Roy</h5> 
+              <div class="mb-2"> ⭐⭐⭐⭐⭐
+              </div> 
+              <p class="card-text text-white">"The facial treatment was amazing. My skin feels so fresh and glowing!"</p>
+            
+            </a>
+          </div> 
+          </div> 
+        </div> 
+      </div>
+      </div>  
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev"> <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span> 
+        <span class="visually-hidden">Previous</span> 
+      </button> 
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next"> <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span> 
+        <span class="visually-hidden">Next</span> 
+      </button> 
+    </div> 
+  </div> 
+</section>
+<!--  Experienced Team-->
+<section class="bg-black py-5 text-center">
+  <div class="container">
+       <div class="section-title">
+       Experienced Team
+      <span class="underline"></span>
+    </div>
+    <div class="row g-4 pt-5 justify-content-center">
+      <div class="col-lg-3 col-md-6">
+       <a href="staffDetails.html" class="text-decoration-none">
+         <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="./assets/image/staff.webp" class="rounded-circle mx-auto mt-3" alt="Staff 1">
+            </div>
+            <div class="flip-card-back text-center">
+              <h5 class="fw-bold text-gold">John Doe</h5>
+              <p class="text-light mb-2">Senior Hair Stylist</p>
+              <div>
+                <a href="#" class="text-primary me-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-info me-2"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-danger"><i class="bi bi-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+       </a>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <a href="#" class="text-decoration-none"></a>
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="./assets/image/staff2.webp" class="rounded-circle mx-auto mt-3" alt="Staff 2">
+            </div>
+            <div class="flip-card-back text-center">
+              <h5 class="fw-bold text-gold">Jane Smith</h5>
+              <p class="text-light mb-2">Facial & Skin Expert</p>
+              <div>
+                <a href="#" class="text-primary me-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-info me-2"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-danger"><i class="bi bi-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-6">
+      <a href="#" class="text-decoration-none">
+          <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="./assets/image/staff3.webp" class="rounded-circle mx-auto mt-3" alt="Staff 3">
+            </div>
+            <div class="flip-card-back text-center">
+              <h5 class="fw-bold text-gold">Mike Johnson</h5>
+              <p class="text-light mb-2">Massage Therapist</p>
+              <div>
+                <a href="#" class="text-primary me-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-info me-2"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-danger"><i class="bi bi-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </a>
+      </div>
+      <div class="col-lg-3 col-md-6">
+       <a href="#" class="text-decoration-none">
+           <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="./assets/image/staff.webp" class="rounded-circle mx-auto mt-3" alt="Staff 4">
+            </div>
+            <div class="flip-card-back text-center">
+              <h5 class="fw-bold text-gold">Emily Davis</h5>
+              <p class="text-light mb-2">Nail & Beauty Specialist</p>
+              <div>
+                <a href="#" class="text-primary me-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-info me-2"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-danger"><i class="bi bi-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+       </a>
+      </div>
+    </div>
+     <div class="text-center mt-5">
+      <a href="staffList.html" class="btn btn-gold px-5 py-2 fw-semibold">View Staff List</a>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container text-center">
+    <div class="section-title">
+       Our Salon Gallery
+      <span class="underline"></span>
+    </div>
+    <div class="scroll-row left-to-right mt-5 mb-4">
+      <div class="scroll-track d-flex gap-4">
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/img1.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g1.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g7.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g2.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g6.webp" alt="Salon 1"></a>
+      </div>
+    </div>
+    <div class="scroll-row right-to-left mt-4">
+      <div class="scroll-track d-flex gap-4">
+       <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g4.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g6.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/img1.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g1.webp" alt="Salon 1"></a>
+        <a href="galleryList.html.html" class="text-decoration-none"><img src="./assets/image/g7.webp" alt="Salon 1"></a>
+      </div>
+    </div>
+     <div class="text-center mt-5">
+      <a href="galleryList.html" class="btn btn-gold px-5 py-2 fw-semibold">View All Gallery</a>
+    </div>
+  </div>
+</section>
+<!--Contact / Booking-->
+<section class="py-5 contact-section">
+  <div class="overlay"></div>
+  <div class="container position-relative">
+    <div class="row align-items-center">
+      <div class="col-lg-5 mb-4 animate-left text-light">
+        <small class="text-warning fw-semibold">⭐⭐⭐⭐⭐ Trusted by 1000+ Clients</small>
+        <p class="lead mb-4">
+          Experience top-class grooming with style, comfort, and perfection.  
+          Our expert stylists are ready to transform your look — anytime, anywhere.
+        </p>
+        <small class="text-warning fw-semibold">APPOINTMENT HOTLINE</small>
+        <h1 class="fw-bold mt-2">
+          <i class="bi bi-scissors me-2 text-warning"></i>0456 788 333
+        </h1>
+        <div class="mt-4">
+          <small class="text-warning fw-semibold">WORKING HOURS</small>
+          <ul class="list-unstyled mt-2">
+            <li>Monday - Friday: 09:00 AM - 08:00 PM</li>
+            <li>Saturday: 10:00 AM - 06:00 PM</li>
+            <li>Sunday: Closed</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-7 animate-right">
+        <div class="card shadow-lg p-5 custom-form-card border-0">
+          <h4 class="fw-bold mb-4 text-center text-dark">Book an Appointment</h4>
+          <form action="" method="post">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label text-dark fw-semibold">Your Name</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="phone" class="form-label text-dark fw-semibold">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+880 1XXX-XXXXXX" required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label text-dark fw-semibold">Email Address</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="Email Address" required>
+              </div>
+              <div class="col-md-6">
+                <label for="date" class="form-label text-dark fw-semibold">Select Date</label>
+                <input type="date" id="date" name="date" class="form-control" required>
+              </div>
+              <div class="col-12">
+                <label for="service" class="form-label text-dark fw-semibold">Select Service</label>
+                <select id="service" name="service" class="form-select" required>
+                  <option value="">-- Select Service --</option>
+                  <option>Hair Styling</option>
+                  <option>Hair Coloring</option>
+                  <option>Facial & Skin Care</option>
+                  <option>Spa & Massage</option>
+                  <option>Manicure & Pedicure</option>
+                </select>
+              </div>
+              <div class="col-12 text-center pt-3">
+                <button type="submit" class="btn custom-form-btn px-4 py-2 fw-semibold">
+                  Submit
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="marquee-section">
+  <div class="marquee-container">
+    <div class="marquee-track">
+      <img src="./assets/image/ber2.webp" alt="Salon Style">
+      <img src="./assets/image/berber22.webp" alt="Barber">
+      <img src="./assets/image/berber21.webp" alt="Haircut">
+      <img src="./assets/image/berber4.webp" alt="Style">
+      <img src="./assets/image/ber2.webp" alt="Salon">
+      <img src="./assets/image/berber22.webp" alt="Barber">
+      <img src="./assets/image/berber21.webp" alt="Haircut">
+      <img src="./assets/image/berber4.webp" alt="Style">
+      <img src="./assets/image/ber2.webp" alt="Salon Style">
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="footer-section text-white">
+  <div class="custom-overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <h5>About Us</h5>
+        <p>Luxury Salon brings style, beauty, and relaxation together in one place. Experience unmatched grooming and spa services with our experts.</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Work Time</h5>
+        <p>🕑 Monday-------10:00-20.00</p>
+        <p>🕑 Tuesday------- 10:00-20.00</p>
+        <p>🕑 Thursday------- 10:00-20.00</p>
+        <p>🕑 saturday------- 10:00-20.00</p>
+        <p>🕑 Sunday------- 10:00-20.00</p>
+        <p>🕑 Friday------- Closed</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Our Services</h5>
+        <a href="#">Hair Styling</a>
+        <a href="#">Skin Care</a>
+        <a href="#">Spa Treatments</a>
+        <a href="#">Massage</a>
+        <a href="#">Pedicure & Manicure</a>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Contact</h5>
+        <p>📍 123 Beauty Street, Dhaka</p>
+        <p>📞 +880 123 456 789</p>
+        <p>📧 info@luxurysalon.com</p>
+      </div>
+    </div>
+    <hr>
+    <p class="text-center mb-0">&copy; 2025 Luxury Salon. All Rights Reserved.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+  const track = document.querySelector('.image-track');
+  track.innerHTML += track.innerHTML;
+  document.querySelectorAll('.scroll-track').forEach(track => {
+    track.innerHTML += track.innerHTML;
+  });
+  document.querySelectorAll(".faq-question").forEach(button => {
+    button.addEventListener("click", () => {
+      const faqItem = button.parentElement;
+      faqItem.classList.toggle("active");
+    });
+  });
+</script>
+<script>
+
+  window.addEventListener('load', () => {
+    const navbar = document.getElementById('mainNavbar');
+    setTimeout(() => {
+      navbar.classList.add('show-navbar');
+    }, 500);
+  });
+  window.addEventListener('scroll', () => {
+    const navbar = document.getElementById('mainNavbar');
+    if(window.scrollY > 50){
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+
+/* service-card js*/
+ document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll('.service-card');
+
+  if('IntersectionObserver' in window){
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    cards.forEach(card => observer.observe(card));
+  } else {
+    // fallback for old browsers
+    cards.forEach(card => card.classList.add('show'));
+  }
+});
+
+/* populer services js*/
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll('.custom-service-card');
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    cards.forEach(card => observer.observe(card));
+  } else {
+    // fallback for old browsers
+    cards.forEach(card => card.classList.add('show'));
+  }
+});
+
+/* hairstyle js*/
+  document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".hairstyle-card");
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, index) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add("show");
+        }, index * 150); // slight delay for cinematic effect
+      }
+    });
+  }, { threshold: 0.15 });
+
+  cards.forEach(card => observer.observe(card));
+});
+/* about js*/
+document.addEventListener("DOMContentLoaded", () => {
+  const items = document.querySelectorAll(".animate-top");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  items.forEach(item => observer.observe(item));
+});
+
+/* contact / from js*/
+document.addEventListener("DOMContentLoaded", () => {
+  const elements = document.querySelectorAll(".animate-left, .animate-right");
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  elements.forEach(el => observer.observe(el));
+});
+
+</script>
+
+
+</body>
+</html>
